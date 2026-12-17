@@ -1,5 +1,7 @@
 # Pod Resources
 
-Shared cheat sheets, reading lists, setup guides, and reference materials for this pod.
+> **Code Only:** Do not upload PDFs, slides, or handouts to GitHub—store those in Google Drive. Use this file to maintain links to helpful coding references, tutorials, and documentation.
 
-- Looking for legacy 2022–2024 Bootcamp modules (Intro Python, R, MATLAB, Machine Learning, Data Management)? Visit the **[ReproRehab Bootcamp Archive](https://reprorehab.github.io/bootcamp-archive/)**.
+## Coding References & Links
+
+- *[Resource Title]* — *[Brief description and URL]*

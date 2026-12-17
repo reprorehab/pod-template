@@ -1,8 +1,9 @@
-# Datasets
+# External Datasets
 
-Place small open or synthetic sample datasets used during Bootcamp here.
+> **Code Only — Do Not Upload Data Files Here:** GitHub should house code only. Never upload datasets, PHI, or identifiable human-subjects data to this repository. Host open or sample datasets on Google Drive, OSF, OpenNeuro, or Zenodo and list links below (or load them programmatically via code).
 
-## Data Policy
+## Dataset Links
 
-1. **No Protected Health Information (PHI):** Never commit identifiable human-subjects or clinical data.
-2. **Keep files under 25 MB:** GitHub is not suited for large raw neuroimaging, motion-capture, or video datasets. Host large datasets on OSF, OpenNeuro, Zenodo, or Google Drive and link to them here instead.
+| Dataset | Description | Source / Download Link |
+| :--- | :--- | :--- |
+| *[Dataset Name]* | *[Brief description]* | *[Google Drive / OSF / OpenNeuro URL]* |
