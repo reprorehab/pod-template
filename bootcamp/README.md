@@ -1,6 +1,6 @@
 # Phase 1: Bootcamp
 
-> **Code Only:** Store scripts, notebooks, and coding exercises here. Put presentation slides, handouts, recordings, and datasets in Google Drive and link to them from the weekly schedule in [`../README.md`](../README.md).
+> **Recommended Scope:** Store scripts, notebooks, coding exercises, small synthetic/simulated demo CSVs, and lightweight documentation images here. We strongly recommend placing presentation slides, handouts, recordings, and real datasets in Google Drive and linking to them from the weekly schedule in [`../README.md`](../README.md).
 
 This folder holds weekly Bootcamp code: live-coding scripts, notebooks, and optional weekly coding assignments.
 

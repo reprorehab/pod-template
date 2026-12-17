@@ -5,5 +5,6 @@
 - [ ] Resource link or documentation update
 
 ## Quick Checklist
-- [ ] Code and Markdown only (no datasets, slides, recordings, PDFs, or PHI — external files are linked)
+- [ ] No Protected Health Information (PHI) or identifiable human-subjects data
+- [ ] Follows code-first recommendations (code, Markdown, lightweight doc images, or small synthetic/simulated demo CSVs; slides, recordings, and real datasets linked externally)
 - [ ] New code files are placed in my own `<your-name>/` subfolder (no unintended edits to others' files)

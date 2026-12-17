@@ -4,7 +4,7 @@
 
 Welcome to **ReproRehab YYYY Pod N**! This repository is the central hub for our pod's code, weekly Bootcamp schedule, Self-Guided Learning projects, and Teaching Assistant (TA) projects.
 
-> **Code Only:** GitHub houses **code only** (scripts, notebooks, and Markdown documentation). Store slides, handouts, recordings, and datasets in **Google Drive** (or OSF/OpenNeuro/Zenodo) and link to them here.
+> **Recommended Scope (Code-First):** We strongly recommend keeping GitHub focused on code, notebooks, Markdown documentation, lightweight images for docs/sites, and small synthetic or simulated demo CSVs (never real or identifiable human-subjects data). Store presentation slides, handouts, recordings, and research datasets in **Google Drive** (or OSF/OpenNeuro/Zenodo) and link to them here.
 
 - **Primary Language / Tools:** [e.g., R, Python, MATLAB, Quarto]
 - **Pod Webpage:** `https://reprorehab.github.io/YYYY-podN/`
@@ -23,14 +23,14 @@ Welcome to **ReproRehab YYYY Pod N**! This repository is the central hub for our
 - **[Syllabus](https://example.com)** — Course schedule, expectations, and key dates
 - **[Slack Channel](https://reprorehab.slack.com/)** — Announcements, questions, and discussion
 - **[Google Drive](https://drive.google.com/)** — Meeting recordings, presentation slides, handouts, and shared datasets
-- **[GitHub Repository](https://github.com/reprorehab/YYYY-podN)** — Code, notebooks, and reproducible scripts (code only)
+- **[GitHub Repository](https://github.com/reprorehab/YYYY-podN)** — Code, notebooks, and documentation
 - **[ReproRehab Portal](https://reprorehab.github.io/)** — Main program hub across all pods and cohorts
 
 ---
 
 ## Phase 1: Bootcamp
 
-During Bootcamp, our pod meets weekly for TA and learner presentations, live coding, and optional coding assignments. Weekly scripts, notebooks, and coding exercises live in [`bootcamp/`](bootcamp/README.md) (code only; link slides and recordings in Google Drive).
+During Bootcamp, our pod meets weekly for TA and learner presentations, live coding, and optional coding assignments. Weekly scripts, notebooks, and coding exercises live in [`bootcamp/`](bootcamp/README.md) (we strongly recommend keeping slides and recordings in Google Drive and linking them below).
 
 | Week | Date | Topic | Presenter | Code | Slides & Recording |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -38,6 +38,10 @@ During Bootcamp, our pod meets weekly for TA and learner presentations, live cod
 | 2 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
 | 3 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
 | 4 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
+| 5 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
+| 6 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
+| 7 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
+| 8 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
 
 ---
 
@@ -64,8 +68,8 @@ During Self-Guided Learning, learners develop independent projects while TAs bui
 | [`bootcamp/`](bootcamp/README.md) | Weekly Bootcamp code, notebooks, and optional coding exercises (`week01/`, `week02/`, ...) |
 | [`self-guided-projects/`](self-guided-projects/README.md) | Independent learner code projects (scripts/notebooks or links to personal repos) |
 | [`ta-projects/`](ta-projects/README.md) | TA code projects developed during Self-Guided Learning (code or repo links) |
-| [`data/`](data/README.md) | Links to external open/sample datasets (no data files committed to GitHub) |
-| [`resources/`](resources/README.md) | Links to coding references, documentation, and cheat sheets (code/Markdown only) |
+| [`data/`](data/README.md) | Small synthetic/simulated demo CSVs and links to external research datasets—never PHI or identifiable human-subjects data |
+| [`resources/`](resources/README.md) | Links to coding references, documentation, and cheat sheets; we recommend linking large PDFs/slides externally |
 
 ---
 

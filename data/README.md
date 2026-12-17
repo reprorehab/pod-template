@@ -1,6 +1,6 @@
-# External Datasets
+# Sample & External Datasets
 
-> **Code Only — Do Not Upload Data Files Here:** GitHub should house code only. Never upload datasets, PHI, or identifiable human-subjects data to this repository. Host open or sample datasets on Google Drive, OSF, OpenNeuro, or Zenodo and list links below (or load them programmatically via code).
+> **No PHI / Recommended Data Scope:** Never commit Protected Health Information (PHI) or identifiable human-subjects data. Small synthetic or simulated demo CSVs (for example, `< 1 MB` with zero human-subjects data) are welcome so scripts and notebooks run out of the box. For research, real, or larger datasets, we strongly recommend hosting them on Google Drive, OSF, OpenNeuro, or Zenodo and listing links below (or loading them programmatically via code).
 
 ## Dataset Links
 

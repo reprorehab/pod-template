@@ -2,7 +2,7 @@
 
 Welcome! Whether you are brand new to GitHub or comfortable with Git, this guide covers everything you need.
 
-> **Code Only:** GitHub houses **code only** (scripts, notebooks, and Markdown documentation). Do not upload presentation slides, PDFs, recordings, or datasets—keep those in Google Drive (or OSF/OpenNeuro/Zenodo) and link to them instead.
+> **Recommended Scope (Code-First):** We strongly recommend keeping GitHub focused on code, notebooks, Markdown documentation, lightweight images for docs/sites, and small synthetic or simulated demo CSVs (never real or identifiable human-subjects data). Please keep presentation slides, large PDFs, recordings, and research datasets in Google Drive (or OSF/OpenNeuro/Zenodo) and link to them instead.
 
 ---
 
@@ -10,6 +10,7 @@ Welcome! Whether you are brand new to GitHub or comfortable with Git, this guide
 
 - **Browse online:** Click any file or folder in this repository (or visit the pod webpage) to read code, notebooks, and scripts.
 - **Download everything:** Click the green **`<> Code`** button at the top of the repo → **Download ZIP**.
+- **Run in the cloud (optional):** If your pod provides **Open in Google Colab**, **MATLAB Online**, or **Posit Cloud** links in `README.md` or notebooks, you can run exercises directly in your browser without local installation.
 - **Clone with Git:**
   ```bash
   git clone https://github.com/reprorehab/<THIS-REPO>.git
@@ -50,9 +51,9 @@ Choose whichever option fits your project best:
 
 ---
 
-## 4. Quick Rules
+## 4. Quick Guidelines
 
-1. **Code and Markdown only:** Do not commit datasets, slides, PDFs, or recordings—host them in Google Drive, OSF, OpenNeuro, or Zenodo and link to them.
-2. **No Protected Health Information (PHI):** Never commit identifiable patient or human-subjects data.
-3. **Keep files lightweight:** Keep repository files small and link large external outputs instead.
+1. **No Protected Health Information (PHI) (strict rule):** Never commit identifiable patient or human-subjects data.
+2. **Keep GitHub code-first (strongly recommended):** Focus on code, notebooks, Markdown documentation, lightweight documentation/site images, and small synthetic/simulated demo CSVs. Host slides, large PDFs, recordings, and real research datasets in Google Drive, OSF, OpenNeuro, or Zenodo and link to them.
+3. **Keep files lightweight:** Avoid committing large binary files; link external outputs instead.
 4. **Use your own subfolder (`<your-name>/`):** Keeping your code in your own folder prevents merge conflicts with classmates.

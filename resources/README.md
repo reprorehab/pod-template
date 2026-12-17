@@ -1,6 +1,6 @@
 # Pod Resources
 
-> **Code Only:** Do not upload PDFs, slides, or handouts to GitHub—store those in Google Drive. Use this file to maintain links to helpful coding references, tutorials, and documentation.
+> **Recommended Scope:** We strongly recommend storing large PDFs, slides, and handouts in Google Drive and linking them here. Markdown guides, cheat-sheet links, and lightweight documentation images are welcome directly in the repository.
 
 ## Coding References & Links
 

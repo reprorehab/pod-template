@@ -1,6 +1,6 @@
 # Phase 2: Self-Guided Learning Projects
 
-> **Code Only:** GitHub is for code and Markdown documentation only. Host slides, PDFs, recordings, and datasets externally (Google Drive, OSF, OpenNeuro, Zenodo) and link to them from your project.
+> **Recommended Scope:** We strongly recommend keeping GitHub focused on code, notebooks, Markdown documentation, lightweight documentation/site images, and small synthetic/simulated demo CSVs (never PHI or identifiable human-subjects data). Host slides, large PDFs, recordings, and research datasets externally (Google Drive, OSF, OpenNeuro, Zenodo) and link to them from your project.
 
 During Self-Guided Learning, learners work independently on projects of their choice.
 
