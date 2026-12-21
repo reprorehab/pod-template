@@ -1,0 +1,32 @@
+{
+  "title": "ReproRehab YYYY — Pod N: [Pod Title / Focus]",
+  "description": "ReproRehab YYYY Pod N open educational materials, Bootcamp code, Self-Guided Learning projects, and Teaching Assistant projects.",
+  "upload_type": "lesson",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "[Last Name, First Name]",
+      "affiliation": "[Institution]",
+      "orcid": "0000-0000-0000-0000"
+    },
+    {
+      "name": "[Last Name, First Name]",
+      "affiliation": "[Institution]",
+      "orcid": "0000-0000-0000-0000"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "reprorehab"
+    }
+  ],
+  "keywords": [
+    "ReproRehab",
+    "rehabilitation science",
+    "reproducible research",
+    "open educational resources",
+    "NIH R25HD105583"
+  ],
+  "notes": "Supported by the National Institutes of Health (NIH) NICHD/NCMRR award R25HD105583 (2022-2027). Review and update the active NIH grant award number annually."
+}

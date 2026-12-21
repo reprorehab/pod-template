@@ -20,7 +20,6 @@ Welcome to **ReproRehab YYYY Pod N**! This repository is the central hub for our
 
 ## Resources & Links
 
-- **[Syllabus](https://example.com)** — Course schedule, expectations, and key dates
 - **[Slack Channel](https://reprorehab.slack.com/)** — Announcements, questions, and discussion
 - **[Google Drive](https://drive.google.com/)** — Meeting recordings, presentation slides, handouts, and shared datasets
 - **[GitHub Repository](https://github.com/reprorehab/YYYY-podN)** — Code, notebooks, and documentation
@@ -32,22 +31,29 @@ Welcome to **ReproRehab YYYY Pod N**! This repository is the central hub for our
 
 During Bootcamp, our pod meets weekly for TA and learner presentations, live coding, and optional coding assignments. Weekly scripts, notebooks, and coding exercises live in [`bootcamp/`](bootcamp/README.md) (we strongly recommend keeping slides and recordings in Google Drive and linking them below).
 
-| Week | Date | Topic | Presenter | Code | Slides & Recording |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
-| 2 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
-| 3 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
-| 4 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
-| 5 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
-| 6 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
-| 7 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
-| 8 | [YYYY-MM-DD] | [Topic] | [Name] | [Folder](bootcamp/) | [Drive Link] |
+| Week | Date | Topic | Presenter | Activity | Code | Slides & Recording | Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | [YYYY-MM-DD] | [Topic] | [Name] | [Activity] | [Folder](bootcamp/) | [Drive Link] | [Notes] |
+| 2 | [YYYY-MM-DD] | [Topic] | [Name] | [Activity] | [Folder](bootcamp/) | [Drive Link] | [Notes] |
+| 3 | [YYYY-MM-DD] | [Topic] | [Name] | [Activity] | [Folder](bootcamp/) | [Drive Link] | [Notes] |
+| 4 | [YYYY-MM-DD] | [Topic] | [Name] | [Activity] | [Folder](bootcamp/) | [Drive Link] | [Notes] |
+| 5 | [YYYY-MM-DD] | [Topic] | [Name] | [Activity] | [Folder](bootcamp/) | [Drive Link] | [Notes] |
+| 6 | [YYYY-MM-DD] | [Topic] | [Name] | [Activity] | [Folder](bootcamp/) | [Drive Link] | [Notes] |
+| 7 | [YYYY-MM-DD] | [Topic] | [Name] | [Activity] | [Folder](bootcamp/) | [Drive Link] | [Notes] |
+| 8 | [YYYY-MM-DD] | [Topic] | [Name] | [Activity] | [Folder](bootcamp/) | [Drive Link] | [Notes] |
 
 ---
 
 ## Phase 2: Self-Guided Learning & TA Projects
 
 During Self-Guided Learning, learners develop independent projects while TAs build their own pod-level projects in parallel.
+
+| Month | Date | Topic |
+| :--- | :--- | :--- |
+| January | [YYYY-MM-DD] | [Topic] |
+| February | [YYYY-MM-DD] | [Topic] |
+| March | [YYYY-MM-DD] | [Topic] |
+| April | [YYYY-MM-DD] | [Topic] |
 
 - **Learner Projects:** Browse or submit your project in [`self-guided-projects/`](self-guided-projects/README.md).
 - **TA Projects:** Browse TA-built code examples and tools in [`ta-projects/`](ta-projects/README.md).

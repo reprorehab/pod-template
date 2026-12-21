@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use materials from this pod, please cite this repository as below."
+title: "ReproRehab YYYY — Pod N: [Pod Title / Focus]"
+type: dataset
+version: "vYYYY.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/reprorehab/YYYY-podN"
+url: "https://reprorehab.github.io/YYYY-podN/"
+abstract: "ReproRehab YYYY Pod N open educational materials, Bootcamp code, Self-Guided Learning projects, and Teaching Assistant projects."
+keywords:
+  - reprorehab
+  - rehabilitation science
+  - reproducible research
+  - open educational resources
+# Replace placeholders below with each TA's details.
+# Remove the `orcid` line if a TA does not have an ORCID.
+authors:
+  - family-names: "[TA 1 Last Name]"
+    given-names: "[TA 1 First Name]"
+    affiliation: "[Institution]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "[TA 2 Last Name]"
+    given-names: "[TA 2 First Name]"
+    affiliation: "[Institution]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"

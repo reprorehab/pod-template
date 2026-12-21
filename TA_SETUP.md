@@ -9,10 +9,14 @@ This guide covers setting up your pod repository, adding code, and reviewing lea
 ## 1. Start-of-Year Setup (5 Minutes)
 
 1. Edit [`README.md`](README.md) (click the **Edit** (pencil) icon in GitHub):
-   - Fill in your **Pod Title / Focus**, **Teaching Assistants**, and **Resources & Links** (Syllabus, Slack, Google Drive, GitHub repo URL).
-   - Fill in the **Phase 1: Bootcamp** weekly schedule table as dates/topics are confirmed.
+   - Fill in your **Pod Title / Focus**, **Teaching Assistants**, and **Resources & Links** (Slack, Google Drive, GitHub repo URL).
+   - Fill in both the **Phase 1: Bootcamp** (8-week) and **Phase 2: Self-Guided Learning & TA Projects** (January–April) schedule tables as dates and topics are confirmed.
 2. Edit [`_config.yml`](_config.yml) to set `title` (e.g., `ReproRehab 2026 — Pod 1`) and `description`.
-3. Visit your live pod webpage (`https://reprorehab.github.io/<THIS-REPO>/`)—any commit to `README.md` or `main` updates this site automatically within ~1 minute.
+3. Update [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json) with your pod's title, description, repository URL, and TA names, affiliations, and optional ORCIDs:
+   - `CITATION.cff` powers GitHub's **Cite this repository** button; `.zenodo.json` powers Zenodo DOI metadata (when both files exist, Zenodo reads `.zenodo.json` rather than `CITATION.cff`, so keep both in sync).
+   - Remove any unused `orcid` placeholder lines if a TA does not have an ORCID.
+   - Verify the active NIH grant award number noted in `.zenodo.json` under `notes` (currently `R25HD105583` for 2022–2027).
+4. Visit your live pod webpage (`https://reprorehab.github.io/<THIS-REPO>/`)—any commit to `README.md` or `main` updates this site automatically within ~1 minute.
    *(If the page is not yet live, ask an Org Owner to toggle GitHub Pages on under **Settings → Pages → Deploy from branch `main` / `(root)`**.)*
 
 ---
@@ -63,3 +67,15 @@ By default, your pod site renders `README.md` directly via GitHub Pages—it req
 - **Quarto:** Add `_quarto.yml`, `index.qmd`, and set `execute: freeze: auto` (commit `_freeze/` so GitHub Actions does not need to install R/Python packages), plus a `.github/workflows/publish.yml` Quarto deploy workflow.
 - **Jupyter Book:** Add `_config.yml`, `_toc.yml`, and a GitHub Actions workflow deploying `_build/html` to `gh-pages` (or Pages via Actions). Note that Jupyter Book's `_config.yml` **replaces** the default root Jekyll `_config.yml` (unless placed in a subfolder such as `book/`), and GitHub Pages source should be switched from `main` to `gh-pages` or GitHub Actions.
 - Keep [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`TA_SETUP.md`](TA_SETUP.md) intact so learners and future TAs still know how to contribute.
+
+---
+
+## 5. End-of-Year Citation & Zenodo DOI Release
+
+At the end of the cohort year, archive your pod curriculum with a persistent, citable Zenodo DOI linked to the `reprorehab` Zenodo Community:
+
+1. Finalize TA names, affiliations, and optional ORCIDs in both [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json), removing any placeholder `orcid` entries without real IDs. Verify the active NIH grant award number in `.zenodo.json` under `notes` (currently `R25HD105583` for 2022–2027).
+2. Ask an Org Owner to toggle this repository **ON** in Zenodo GitHub settings (`zenodo.org/account/settings/github/`).
+3. Create a GitHub Release tagged `vYYYY.0` (e.g., `v2027.0`) to trigger Zenodo to mint a persistent DOI under the `reprorehab` Community.
+4. Optionally add the custom NIH grant award (`R25HD105583`, or the renewed award number) via Zenodo's **Edit -> Funding -> Add custom award** UI (custom awards are added in Zenodo's UI rather than inside `.zenodo.json` `grants`, which expects OpenAIRE-indexed grant IDs).
+5. Add the minted Zenodo DOI badge and link to [`README.md`](README.md) before the repository is archived.
