@@ -24,6 +24,7 @@ Welcome to **ReproRehab YYYY Pod N**! This repository is the central hub for our
 - **[Google Drive](https://drive.google.com/)** — Meeting recordings, presentation slides, handouts, and shared datasets
 - **[GitHub Repository](https://github.com/reprorehab/YYYY-podN)** — Code, notebooks, and documentation
 - **[ReproRehab Portal](https://reprorehab.github.io/)** — Main program hub across all pods and cohorts
+- **Cloud Execution (Optional):** Include **Google Colab** (Python) or **Posit Cloud** (R) workspace/notebook links for zero-install Week 1 onboarding; see [`TA_SETUP.md`](TA_SETUP.md) for copy-paste badge snippets.
 
 ---
 

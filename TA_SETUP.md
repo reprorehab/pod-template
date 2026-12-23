@@ -36,9 +36,19 @@ This guide covers setting up your pod repository, adding code, and reviewing lea
    *(RStudio user state, Python, MATLAB, OS, and VS Code temp files are automatically ignored by `.gitignore`; `.Rproj` project files remain tracked for R pods.)*
 
 ### Optional: Cloud Execution Links (Colab / MATLAB Online / Posit Cloud)
-To let learners run notebooks or scripts in the browser without installing software locally, you can optionally include cloud launch links in `README.md` or at the top of notebooks:
+To let learners run notebooks or scripts in the browser without installing software locally, you can optionally include cloud launch links in `README.md` or at the top of notebooks. Letting learners run Week 1 exercises in the browser helps keep the first session focused on concepts before troubleshooting local IDE installations.
+
+Copy-paste badge snippets:
+
+```markdown
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/reprorehab/<THIS-REPO>/blob/main/<path-to-notebook.ipynb>)
+
+[![Open in Posit Cloud](https://img.shields.io/badge/Open%20in-Posit%20Cloud-447099?logo=posit&logoColor=white)](https://posit.cloud/content/<PROJECT-ID>)
+```
+
 - **Google Colab:** `https://colab.research.google.com/github/reprorehab/<THIS-REPO>/blob/main/<path-to-notebook.ipynb>`
-- **MATLAB Online / Posit Cloud:** Link directly to your pod's workspace or MATLAB File Exchange / GitHub integration URL.
+- **Posit Cloud:** Link directly to your pod's shared workspace project (`https://posit.cloud/content/<PROJECT-ID>`).
+- **MATLAB Online:** Link directly to your MATLAB File Exchange or GitHub integration URL.
 
 ---
 
